@@ -1,0 +1,6 @@
+
+#include "ihm_pins.h"
+const gpio_num_t segment_pins[7]={SEG_A,SEG_B,SEG_C,SEG_D,SEG_E,SEG_F,SEG_G};
+const gpio_num_t digit_pins[TOTAL_DIGITS]={DIGIT_1,DIGIT_2,DIGIT_3};
+const gpio_num_t led_pins[5]={LED_SWING_PIN,LED_DRENO_PIN,LED_CLIMA_PIN,LED_VENT_PIN,LED_EXAUSTAO_PIN};
+const gpio_num_t button_pins[10]={BTN_MAIS_PIN,BTN_MENOS_PIN,BTN_CLIMA_PIN,BTN_VENT_PIN,BTN_DRENO_PIN,BTN_SWING_PIN,BTN_EXAUSTAO_PIN,BTN_ONOFF_PIN,BTN_SET_PIN,BTN_RESETWIFI_PIN};
